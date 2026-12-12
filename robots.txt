@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jisanflex-kobe.github.io/gdr-cheonan-dongnam/sitemap.xml

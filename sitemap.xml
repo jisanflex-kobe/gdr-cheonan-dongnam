@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://jisanflex-kobe.github.io/gdr-cheonan-dongnam/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://jisanflex-kobe.github.io/gdr-cheonan-dongnam/img/hero.jpg</image:loc>
+      <image:title>GDR아카데미 천안동남점 오픈 타석</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jisanflex-kobe.github.io/gdr-cheonan-dongnam/img/open-bay-aisle.jpg</image:loc>
+      <image:title>GDR PLUS 스윙 분석 타석</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jisanflex-kobe.github.io/gdr-cheonan-dongnam/img/private-room.jpg</image:loc>
+      <image:title>프라이빗 룸 타석</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://jisanflex-kobe.github.io/gdr-cheonan-dongnam/img/lounge.jpg</image:loc>
+      <image:title>락커룸과 대기 라운지</image:title>
+    </image:image>
+  </url>
+</urlset>
